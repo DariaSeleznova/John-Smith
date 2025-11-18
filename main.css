@@ -1,0 +1,400 @@
+/*===========fonds==========*/
+@font-face {
+    font-family: Roboto;
+    src: url(./Roboto/static/Roboto-Regular.ttf);
+    font-weight: 400;
+}
+
+/*================main css==========*/
+body {
+    margin: 0;
+    font-family: Roboto;
+    font-weight: 400;
+    padding-top: 15px;
+    background-color: rgba(244, 244, 244, 1);
+    font-size: 33px;
+}
+
+body p {
+    padding-left: 18px;
+}
+
+.container {
+    width: 960px;
+    margin: auto;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    text-align: left;
+}
+
+/*_____header_____*/
+
+header {
+    font-size: 33px;
+    padding: 15px 0 15px 0;
+    color: rgba(39, 40, 50, 1);
+}
+
+/*_____main_____*/
+
+/*__main-section-1___*/
+
+.visiting {
+    position: relative;
+    height: 539px;
+    background: url(./image/intro_image.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgba(255, 255, 255, 1);
+}
+
+.cutaway {
+    width: 100%;
+    height: 540px;
+    align-items: center;
+    background-color: rgba(253, 110, 110, 0.4);
+    display: flex;
+    font-size: 48px;
+}
+
+.cutaway button {
+    margin-top: 43px;
+    padding: 18px 28px 19px 28px;
+    background: none;
+    border: 2px solid rgba(255, 255, 255, 1);
+    font-family: Roboto;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 1);
+}
+
+.cutaway button:hover {
+    background-color: rgba(253, 110, 110, 0.7);
+}
+
+.intro-info {
+    width: 960px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 75px;
+    margin-bottom: 75px;
+    font-size: 36px;
+    color: rgba(105, 105, 105, 1);
+}
+
+.intro-content,
+.contact-form {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.intro-content p {
+    font-size: 14px;
+}
+
+.skill {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 44px;
+    background-color: rgba(247, 247, 247, 1);
+    margin-bottom: 18px;
+}
+
+.bar {
+    height: 100%;
+    background-color: rgba(217, 217, 217, 1);
+}
+
+/*_____main-section-2____*/
+
+.portfolio {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(237, 237, 237, 1);
+}
+
+.portfolio .container {
+    margin-top: 80px;
+    color: rgba(77, 77, 77, 1);
+    font-size: 31px;
+}
+
+.top_section,
+.middle_top_section,
+.middle_bottom_section,
+.bottom_section {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 350px;
+    margin: 0;
+}
+
+.top_section {
+    margin-top: 33px;
+}
+
+.birds,
+.field,
+.bridge,
+.raybans,
+.sand,
+.people,
+.beach,
+.lake,
+.sky,
+.ocean {
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.birds,
+.bridge {
+    width: 28%;
+}
+
+.birds {
+    background-image: url(./image/image_card_birds.png);
+}
+
+.bridge {
+    background-image: url(./image/image_card_bridge.png);
+}
+
+.portfolio p:first-child {
+    color: rgba(255, 255, 255, 1);
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.portfolio p:nth-child(2) {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.49);
+    margin-top: 0;
+}
+
+.coments {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.field {
+    width: 44%;
+    background-image: url(./image/image_card_field.png);
+}
+
+.raybans,
+.sand,
+.sky,
+.ocean {
+    width: 50%;
+}
+
+.raybans {
+    background-image: url(./image/image_card_raybans.png);
+}
+
+.sand {
+    background-image: url(./image/image_card_sand.png);
+}
+
+.people,
+.lake {
+    width: 33%;
+}
+
+.beach {
+    width: 34%;
+}
+
+.people {
+    background-image: url(./image/image_card_people.png);
+}
+
+.beach {
+    background-image: url(./image/image_card_beach.png);
+}
+
+.lake {
+    background-image: url(./image/image_card_lake.png);
+}
+
+.sky {
+    background-image: url(./image/image_card_sky.png);
+}
+
+.ocean {
+    background-image: url(./image/image_card_ocean.png);
+}
+
+/*____main-section-3____*/
+
+.contact {
+    margin-top: 80px;
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: rgba(105, 105, 105, 1);
+}
+
+.contact p {
+    padding-left: 0;
+    font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: none;
+    font-size: 20px;
+    color: rgba(209, 209, 209, 1);
+    padding-left: 15px;
+}
+
+.contact-form input {
+    height: 58px;
+}
+
+.contact-form input:nth-child(odd) {
+    background-color: rgba(247, 247, 247, 1);
+}
+
+.contact-form input:nth-child(2) {
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.contact-form textarea {
+    height: 128px;
+    background-color: rgba(255, 255, 255, 1);
+    resize: none;
+    padding-top: 15px;
+}
+
+.contact-form button {
+    width: 150px;
+    height: 56px;
+    border: none;
+    font-family: Roboto;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(209, 209, 209, 1);
+}
+
+/*____footer____*/
+
+footer {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 1);
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-content {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content p {
+    font-size: 22px;
+    color: rgba(196, 196, 196, 1);
+}
+
+.media {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 230px;
+}
+
+/*==============media request==============*/
+
+/*_____media 990px_____*/
+@media(max-width:990px) {
+
+
+    .intro-info,
+    .contact,
+    .footer-content,
+    .container {
+        flex-direction: column;
+        padding-left: 18px;
+        align-items: baseline;
+    }
+
+    .birds,
+    .bridge,
+    .people,
+    .lake {
+        width: 33%;
+    }
+
+    .field {
+        width: 34%;
+    }
+}
+
+/*_____media 480px_____*/
+
+@media(max-width:480px) {
+
+    .contact,
+    .intro-info,
+    .top_section,
+    .middle_top_section,
+    .middle_bottom_section,
+    .bottom_section {
+        width: 460px;
+        height: auto;
+    }
+
+    .top_section,
+    .middle_top_section,
+    .middle_bottom_section,
+    .bottom_section {
+        flex-direction: column;
+
+    }
+
+    .coments {
+        height: 350px;
+    }
+
+    .birds,
+    .bridge,
+    .field,
+    .raybans,
+    .sand,
+    .sky,
+    .ocean,
+    .people,
+    .beach,
+    .lake {
+        width: 100%;
+        height: 100%;
+        margin: 10px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
